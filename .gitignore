@@ -6,6 +6,9 @@ media/
 *.mp3
 *.wav
 
+# Configurații de laborator cu parole de test
+*.[pP][kK][tT]
+
 # Chei și setări locale
 .env
 .env.*
