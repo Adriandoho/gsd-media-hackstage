@@ -1,0 +1,49 @@
+{
+  "model_selection": { "model": "test-b", "effort": "xhigh" },
+  "turn": {
+    "project": "prj_00000000000000000000000000000001",
+    "message": "msg_00000000000000000000000000000001",
+    "revision": 1
+  },
+  "tool_request": {
+    "revision": 1,
+    "reply_to": "msg_00000000000000000000000000000001",
+    "call": {
+      "tool": "reply_brief",
+      "arguments": {
+        "steps": [
+          "Peisaj lunar",
+          "Clip final"
+        ]
+      }
+    }
+  },
+  "tool_result": {
+    "staged": true
+  },
+  "reply": {
+    "revision": 1,
+    "reply_to": "msg_00000000000000000000000000000001",
+    "text": "Propun să începem cu o vedere de ansamblu a peisajului lunar.",
+    "proposal": {
+      "tool": "reply_brief",
+      "arguments": {
+        "steps": [
+          "Peisaj lunar",
+          "Clip final"
+        ]
+      }
+    }
+  },
+  "saved_message": {
+    "id": "msg_00000000000000000000000000000002",
+    "room": "studio",
+    "role": "assistant",
+    "provider": "codex",
+    "text": "Propun să începem cu o vedere de ansamblu a peisajului lunar.",
+    "asset_ids": [],
+    "reply_to": "msg_00000000000000000000000000000001",
+    "source_id": null,
+    "version": null
+  }
+}

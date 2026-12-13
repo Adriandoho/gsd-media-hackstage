@@ -1,0 +1,39 @@
+{
+  "preview_v1": [
+    {
+      "id": "job_000", "project_id": "prj_001", "version": 1, "quality": "preview",
+      "status": "queued", "progress": 0, "result_url": null, "error": null
+    },
+    {
+      "id": "job_000", "project_id": "prj_001", "version": 1, "quality": "preview",
+      "status": "running", "progress": 45, "result_url": null, "error": null
+    },
+    {
+      "id": "job_000", "project_id": "prj_001", "version": 1, "quality": "preview",
+      "status": "succeeded", "progress": 100, "result_url": "/api/media/preview_001", "error": null
+    }
+  ],
+  "preview": [
+    {
+      "id": "job_001", "project_id": "prj_001", "version": 2, "quality": "preview",
+      "status": "queued", "progress": 0, "result_url": null, "error": null
+    },
+    {
+      "id": "job_001", "project_id": "prj_001", "version": 2, "quality": "preview",
+      "status": "running", "progress": 45, "result_url": null, "error": null
+    },
+    {
+      "id": "job_001", "project_id": "prj_001", "version": 2, "quality": "preview",
+      "status": "succeeded", "progress": 100, "result_url": "/api/media/preview_002", "error": null
+    }
+  ],
+  "failed": {
+    "id": "job_001", "project_id": "prj_001", "version": 2, "quality": "preview",
+    "status": "failed", "progress": 45, "result_url": null,
+    "error": { "code": "RENDER_FAILED", "message": "Randarea s-a oprit. Încearcă din nou.", "retryable": true }
+  },
+  "final": {
+    "id": "job_002", "project_id": "prj_001", "version": 2, "quality": "final",
+    "status": "succeeded", "progress": 100, "result_url": "/api/media/final_002", "error": null
+  }
+}

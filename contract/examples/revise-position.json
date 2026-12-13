@@ -1,0 +1,11 @@
+{
+  "project_id": "prj_001",
+  "base_version": 2,
+  "changes": {
+    "captions": [
+      { "start": 0.00, "end": 0.45, "text": "Ăsta", "emphasis": true, "position": "top" },
+      { "start": 0.45, "end": 1.10, "text": "e ceasul", "emphasis": false },
+      { "start": 2.70, "end": 3.05, "text": "meu.", "emphasis": false }
+    ]
+  }
+}

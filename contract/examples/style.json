@@ -1,0 +1,19 @@
+{
+  "id": "ugc-produs-rapid",
+  "name": "UGC produs · tăieturi rapide",
+  "description": "Creator care vorbește la cameră despre un produs, tăieturi dese, subtitrări mari cuvânt cu cuvânt.",
+  "aspect": "9:16",
+  "avg_shot_s": 1.8,
+  "remove_pauses_over_s": 0.35,
+  "hook": "primul cuvânt în primele 0,3 s, text mare sus",
+  "captions": {
+    "position": "center",
+    "words_per_line": 3,
+    "highlight": "word"
+  },
+  "zoom_on_emphasis": 1.15,
+  "broll_every_s": 4,
+  "music_duck_db": -18,
+  "look": "warm-contrast",
+  "end_card": true
+}

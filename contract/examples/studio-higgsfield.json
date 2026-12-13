@@ -1,0 +1,19 @@
+{
+  "proposal": {
+    "tool": "propose_generation",
+    "arguments": {
+      "stage_id": "stage_001",
+      "kind": "frame",
+      "prompt": "Dimineață pe o plajă pustie, lumină caldă.",
+      "aspect": "16:9",
+      "references": [],
+      "estimated_credits": 0
+    }
+  },
+  "estimate": { "revision": 4 },
+  "totals": [3, 6, 9, 12],
+  "generate": { "revision": 4, "count": 4, "credits": 12 },
+  "quote": { "revision": 4 },
+  "submit": { "revision": 6, "credits": 3 },
+  "check": { "revision": 8 }
+}

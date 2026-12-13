@@ -1,0 +1,13 @@
+{
+  "mode": "example",
+  "platform": "youtube",
+  "posts": [
+    { "id": "post_001", "title": "Intro lung", "views": 1000, "completions": 380 },
+    { "id": "post_002", "title": "Intro scurt", "views": 800, "completions": 400 }
+  ],
+  "expected": {
+    "completion_pct": [38, 50],
+    "delta_pp": 12,
+    "suggested_request": "Testează o introducere mai scurtă și păstrează restul montajului."
+  }
+}

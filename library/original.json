@@ -1,0 +1,19 @@
+{
+  "id": "original",
+  "name": "Original",
+  "description": "Păstrează cadrul întreg, culorile și ritmul sursei. Transcrierea rămâne separată de imagine.",
+  "aspect": "Original",
+  "avg_shot_s": 0,
+  "remove_pauses_over_s": 0,
+  "hook": "Începutul filmării, fără zoom",
+  "captions": {
+    "position": "bottom",
+    "words_per_line": 0,
+    "highlight": "none"
+  },
+  "zoom_on_emphasis": 1,
+  "broll_every_s": 0,
+  "music_duck_db": 0,
+  "look": "original",
+  "end_card": false
+}

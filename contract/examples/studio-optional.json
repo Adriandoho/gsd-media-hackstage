@@ -1,0 +1,20 @@
+{
+  "skip": {"revision": 8, "action": "skip", "asset_id": null},
+  "resume": {"revision": 9, "action": "resume", "asset_id": null},
+  "request": "Nu mai generăm imaginea de start, continuăm direct cu video-ul pe baza referințelor noastre.",
+  "proposal": {
+    "tool": "propose_generation",
+    "arguments": {
+      "stage_id": "stage_video",
+      "kind": "video",
+      "duration_s": 5,
+      "aspect": "9:16",
+      "estimated_credits": 0,
+      "prompt": "One continuous shot. The woman in @image1 slowly turns toward the sea at the terrace in @image2.",
+      "references": [
+        {"asset_id": "asset_sheet", "role": "identity"},
+        {"asset_id": "asset_location", "role": "location"}
+      ]
+    }
+  }
+}

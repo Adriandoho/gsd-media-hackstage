@@ -1,0 +1,4 @@
+interface:
+  display_name: "GSD UGC"
+  short_description: "Clean a spoken take and review the cut in Editing Room"
+  default_prompt: "Use $gsd-ugc to clean my talking-head clip and show me the preview for approval."

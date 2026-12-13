@@ -1,0 +1,117 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+
+/* Obturator · neutral viewing surfaces and the creator’s selection. */
+@theme {
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  --color-bg-app: #141516;
+  --color-bg-surface: #191a1c;
+  --color-bg-raised: #202123;
+  --color-bg-hover: #2a2b2e;
+
+  --color-border-subtle: #303134;
+  --color-border-default: #424346;
+
+  --color-text-primary: #f6f5f2;
+  --color-text-secondary: #c0c1c4;
+  --color-text-muted: #a1a3a8;
+  --color-text-on-accent: #131313;
+
+  --color-accent-default: #ffd12e;
+  --color-accent-soft: #343025;
+  --color-accent-text: #ffda56;
+
+  --color-status-approved: #3ddc97;
+  --color-status-approved-soft: #12281f;
+  --color-status-working: #9dceff;
+  --color-status-working-soft: #162839;
+  --color-status-error: #ff6b6b;
+  --color-status-error-soft: #331a1c;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+}
+
+/* Text styles, one utility per Figma text style. */
+@utility t-display {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+@utility t-heading {
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+@utility t-body {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}
+@utility t-body-strong {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+@utility t-label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+@utility t-overline {
+  font-size: 11px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+@utility t-caption {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    background-color: var(--color-bg-app);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 20px;
+    -webkit-font-smoothing: antialiased;
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Thin, dark scrollbars inside panels. */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-border-default) transparent;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  /* Focus ring from the Button "Focus" variant: 2 px, accent/text, outside. */
+  :focus-visible {
+    outline: 2px solid var(--color-accent-text);
+    outline-offset: 2px;
+  }
+
+  ::placeholder {
+    color: var(--color-text-muted);
+    opacity: 1;
+  }
+}

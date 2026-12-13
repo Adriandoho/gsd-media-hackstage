@@ -1,0 +1,8 @@
+{
+  "error": {
+    "code": "VERSION_CONFLICT",
+    "message": "Există deja o versiune mai nouă. Verifică v2 înainte de a reaplica schimbarea.",
+    "retryable": false,
+    "current_version": 2
+  }
+}

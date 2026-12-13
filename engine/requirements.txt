@@ -1,0 +1,8 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+numpy==2.5.5
+faster-whisper==1.2.1
+mcp==1.30.0
+# TestClient
+httpx==0.29.0

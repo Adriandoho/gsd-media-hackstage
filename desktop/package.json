@@ -1,0 +1,19 @@
+{
+  "name": "gsd-media-desktop",
+  "productName": "GSD Media",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "main.mjs",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && electron build",
+    "package:mac": "npm run build && node package-mac.mjs",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.7.0",
+    "playwright-core": "1.66.0"
+  }
+}

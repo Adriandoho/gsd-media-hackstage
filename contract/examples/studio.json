@@ -1,0 +1,25 @@
+{
+  "mode": "example",
+  "workflows": [
+    {
+      "id": "ugc", "tab": "production", "name": "UGC cu voce",
+      "steps": ["Brief", "Personaj fictiv", "Locație", "Voce", "Cadru vorbit"],
+      "sample_file": null, "aspect": "9:16"
+    },
+    {
+      "id": "valusis", "tab": "production", "name": "VALUSIS",
+      "steps": ["Personaj și mâini", "Produs", "Locație și lumină", "Previz 3D", "Generare", "Montaj"],
+      "sample_file": "01-valusis.mp4", "aspect": "9:16"
+    },
+    {
+      "id": "supercars", "tab": "production", "name": "Supercars",
+      "steps": ["Referință", "Traiectorie cameră", "Vehicule și locație", "Previz", "Generare", "Verificare"],
+      "sample_file": "02-supercars.mp4", "aspect": "9:16"
+    },
+    {
+      "id": "wick", "tab": "animation", "name": "WICK",
+      "steps": ["Poveste", "Stil vizual", "Cadre", "Personaje", "Animație Blender", "Randare", "Sunet"],
+      "sample_file": "03-wick.mp4", "aspect": "2.39:1"
+    }
+  ]
+}

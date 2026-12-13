@@ -1,0 +1,6 @@
+# Local deliverables containing embedded motion or video.
+Demo.html
+Clac.html
+assets/snap.webp
+build/
+__pycache__/

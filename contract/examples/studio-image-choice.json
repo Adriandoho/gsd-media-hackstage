@@ -1,0 +1,5 @@
+{
+  "select": {"revision": 6, "action": "select_image", "asset_id": "asset_00000000000000000000000000000001"},
+  "replace": {"revision": 7, "action": "select_image", "asset_id": "asset_00000000000000000000000000000002"},
+  "clear": {"revision": 8, "action": "clear_image", "asset_id": null}
+}

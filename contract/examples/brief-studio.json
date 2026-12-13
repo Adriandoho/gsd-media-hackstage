@@ -1,0 +1,32 @@
+{
+  "accepted_idea": {
+    "tool": "reply_brief",
+    "arguments": {
+      "steps": ["Portret", "Ținută", "Fișa personajului", "Locație", "Cadru de referință", "Clip de 5 secunde"],
+      "stage_kinds": ["portrait", "outfit", "character", "location", "anchor", "video"],
+      "first_generation": {
+        "kind": "portrait",
+        "aspect": "3:4",
+        "prompt": "Fictional 24-year-old Italian woman, wavy dark hair, warm brown eyes, fine freckles",
+        "estimated_credits": 0
+      }
+    }
+  },
+  "outfit": {
+    "kind": "outfit",
+    "aspect": "3:4",
+    "prompt": "White cotton sundress, leather sandals and small gold earrings.",
+    "estimated_credits": 0
+  },
+  "sheet": {
+    "kind": "character",
+    "aspect": "16:9",
+    "prompt": "Match the selected hairline, freckles and garment seams.",
+    "references": [
+      { "role": "identity", "asset_id": "asset_00000000000000000000000000000001" },
+      { "role": "outfit", "asset_id": "asset_00000000000000000000000000000002" }
+    ],
+    "estimated_credits": 0
+  },
+  "sheet_quote": { "model": "nano_banana_3", "aspect": "16:9", "resolution": "4k" }
+}

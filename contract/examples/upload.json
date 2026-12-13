@@ -1,0 +1,11 @@
+{
+  "project_id": "prj_001",
+  "asset_id": "asset_001",
+  "duration_s": 8.0,
+  "transcript": [
+    { "start": 0.40, "end": 0.85, "text": "Ăsta" },
+    { "start": 0.85, "end": 1.00, "text": "e" },
+    { "start": 1.00, "end": 1.50, "text": "ceasul" },
+    { "start": 3.85, "end": 4.20, "text": "meu." }
+  ]
+}

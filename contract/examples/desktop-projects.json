@@ -1,0 +1,25 @@
+{
+  "list": [
+    {
+      "project_id": "prj_11111111111111111111111111111111",
+      "title": "Lumina din port",
+      "revision": 3,
+      "stamp": "1797100000123456789",
+      "updated_ms": 1797100000123,
+      "pinned": true,
+      "archived": false,
+      "has_source": false,
+      "generating": true
+    }
+  ],
+  "request": {
+    "action": "rename",
+    "title": "Portul la apus",
+    "revision": 3,
+    "stamp": "1797100000123456789"
+  },
+  "response": {
+    "project_id": "prj_11111111111111111111111111111111",
+    "action": "rename"
+  }
+}

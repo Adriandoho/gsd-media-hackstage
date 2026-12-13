@@ -1,0 +1,11 @@
+{
+  "project_id": "prj_editor",
+  "revision": 9,
+  "reply_to": "msg_009",
+  "text": "Am accelerat primul segment, am răcit culorile și am adăugat o trecere de 0,4 s între cele două cadre.",
+  "edit": {
+    "keep": [{"start":0,"end":2,"speed":2},{"start":3,"end":5}],
+    "grade": {"brightness":0.04,"contrast":1.1,"saturation":0.9,"warmth":-0.05},
+    "effects": [{"kind":"dissolve","at":0.8,"duration":0.4}]
+  }
+}

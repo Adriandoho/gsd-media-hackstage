@@ -1,0 +1,24 @@
+{
+  "project_id": "prj_001",
+  "duration_s": 13.041667,
+  "cut_times_s": [2.583333, 5.25, 8.041667],
+  "style": {
+    "id": "ref_001",
+    "name": "Ritm din referință",
+    "description": "Ritmul estimat din patru cadre, cu setările vizuale ale presetului UGC.",
+    "aspect": "9:16",
+    "avg_shot_s": 3.26,
+    "remove_pauses_over_s": 0.35,
+    "hook": "primul cuvânt în primele 0,3 s, text mare sus",
+    "captions": {
+      "position": "center",
+      "words_per_line": 3,
+      "highlight": "word"
+    },
+    "zoom_on_emphasis": 1.15,
+    "broll_every_s": 4,
+    "music_duck_db": -18,
+    "look": "warm-contrast",
+    "end_card": true
+  }
+}

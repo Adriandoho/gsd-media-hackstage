@@ -1,0 +1,23 @@
+# Media: se dau prin AirDrop, nu prin git
+media/
+*.mp4
+*.mov
+*.m4a
+*.mp3
+*.wav
+
+# Chei și setări locale
+.env
+.env.*
+!.env.example
+
+# Dependențe și build
+node_modules/
+.next/
+dist/
+build/
+__pycache__/
+.venv/
+
+# Sistem
+.DS_Store

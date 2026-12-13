@@ -1,0 +1,10 @@
+{
+  "project_id": "prj_001",
+  "revision": 15,
+  "reply_to": "msg_003",
+  "text": "Am adăugat @Image2 în dreapta jos și am mixat @Audio1 la −6 dB.",
+  "edit": {
+    "broll": [{"src":"asset_004","at":2,"duration":1,"position":"bottom-right"}],
+    "music": {"src":"asset_005","at":1,"in":0,"duration":3,"volume_db":-6}
+  }
+}

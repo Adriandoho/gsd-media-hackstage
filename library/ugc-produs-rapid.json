@@ -1,0 +1,19 @@
+{
+  "id": "ugc-produs-rapid",
+  "name": "UGC produs · prima versiune",
+  "description": "Păstrează clipul integral, subtitrează vocea în română și adaugă un zoom scurt la început.",
+  "aspect": "9:16",
+  "avg_shot_s": 1.8,
+  "remove_pauses_over_s": 0.35,
+  "hook": "Un singur zoom discret dacă primele 1,5 secunde sunt disponibile",
+  "captions": {
+    "position": "center",
+    "words_per_line": 1,
+    "highlight": "word"
+  },
+  "zoom_on_emphasis": 1.15,
+  "broll_every_s": 4,
+  "music_duck_db": -18,
+  "look": "warm-contrast",
+  "end_card": false
+}

@@ -1,0 +1,11 @@
+{
+  "project_id": "prj_studio",
+  "revision": 7,
+  "stage_id": "stage_002",
+  "message_id": "msg_003",
+  "kind": "character",
+  "prompt": "Aceeași astronaută fictivă, costum alb, vedere frontală, profil, trei sferturi și corp întreg, fundal neutru.",
+  "aspect": "16:9",
+  "references": [{"role": "identity", "asset_id": "asset_portrait"}],
+  "estimated_credits": 5
+}

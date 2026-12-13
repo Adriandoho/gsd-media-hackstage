@@ -1,0 +1,28 @@
+{
+  "project_id": "prj_001",
+  "revision": 15,
+  "primary_asset_id": "asset_001",
+  "assets": [
+    {"id":"asset_001","alias":"@Video1","name":"Luna.mp4","kind":"video","role":"source","duration_s":8,"ai_label":true},
+    {"id":"asset_002","alias":"@Video2","name":"Lumina.mp4","kind":"video","role":"reference","duration_s":4},
+    {"id":"asset_003","alias":"@Image1","name":"Personaj.png","kind":"image","role":"reference","duration_s":null},
+    {"id":"asset_004","alias":"@Image2","name":"Peisaj.png","kind":"image","role":"reference","duration_s":null},
+    {"id":"asset_005","alias":"@Audio1","name":"Ambianță.wav","kind":"audio","role":"reference","duration_s":5}
+  ],
+  "messages": [
+    {"id":"msg_001","room":"studio","role":"user","text":"O femeie se plimbă pe Lună.","asset_ids":[],"reply_to":null,"source_id":null,"version":null},
+    {"id":"msg_002","room":"studio","role":"assistant","text":"Începem cu personajul și peisajul.","asset_ids":[],"reply_to":"msg_001","source_id":null,"version":null},
+    {"id":"msg_003","room":"editing","role":"user","text":"Folosește @Video2 doar ca reper. Pune @Image2 în dreapta jos între 2 și 3 s și @Audio1 la −6 dB între 1 și 4 s.","asset_ids":["asset_002","asset_004","asset_005"],"style_only_ids":["asset_002"],"reply_to":null,"source_id":"asset_001","version":null}
+  ],
+  "steps": ["Fișă de personaj", "Peisaj lunar", "Mișcare"],
+  "stages": [
+    {"id":"stage_001","title":"Fișă de personaj","asset_ids":["asset_003"],"approved_asset_id":"asset_003","feedback":null},
+    {"id":"stage_002","title":"Peisaj lunar","asset_ids":["asset_004"],"approved_asset_id":"asset_004","feedback":null},
+    {"id":"stage_003","title":"Mișcare","asset_ids":["asset_001"],"approved_asset_id":"asset_001","feedback":null}
+  ],
+  "stage_decisions": [
+    {"stage_id":"stage_001","action":"approve","revision":11,"asset_id":"asset_003","feedback":null},
+    {"stage_id":"stage_002","action":"approve","revision":12,"asset_id":"asset_004","feedback":null},
+    {"stage_id":"stage_003","action":"approve","revision":13,"asset_id":"asset_001","feedback":null}
+  ]
+}

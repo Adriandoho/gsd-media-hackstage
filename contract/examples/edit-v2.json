@@ -1,0 +1,26 @@
+{
+  "id": "edit_002",
+  "project_id": "prj_001",
+  "version": 2,
+  "style": "ugc-produs-rapid",
+  "aspect": "9:16",
+  "segments": [
+    { "src": "asset_001", "in": 0.40, "out": 3.10 },
+    { "src": "asset_001", "in": 3.85, "out": 7.20 }
+  ],
+  "captions": [
+    { "start": 0.00, "end": 0.45, "text": "Ăsta", "emphasis": true },
+    { "start": 0.45, "end": 1.10, "text": "e ceasul", "emphasis": false },
+    { "start": 2.70, "end": 3.05, "text": "meu.", "emphasis": false }
+  ],
+  "zooms": [],
+  "broll": [],
+  "music": null,
+  "look": "warm-contrast",
+  "end_card": { "text": "Link în bio", "duration": 1.50 },
+  "post": {
+    "caption": "Un detaliu din rutina mea.",
+    "hashtags": ["#ceas"]
+  },
+  "ai_label": true
+}
